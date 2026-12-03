@@ -1,6 +1,6 @@
 # Ushna & Usama — Royal Wedding Website
 
-A luxury, royal-style static wedding website for the wedding of **Ushna Irfan** and **Usama Zia** — emerald, maroon, ivory and gold, with a Three.js golden particle field, 3D-tilt event cards, parallax hero, live countdown, invitation gallery with lightbox, and an RSVP form.
+A luxury, royal-style static wedding website for the wedding of **Ushna Irfan** and **Engr. Usama Zia** — emerald, maroon, ivory and gold, with a Three.js golden particle field, 3D-tilt event cards, parallax hero, live countdown, invitation gallery with lightbox, and an RSVP form.
 
 No build step, no backend. Deploy as a static site on Vercel.
 
@@ -8,11 +8,12 @@ No build step, no backend. Deploy as a static site on Vercel.
 
 | Event | Day & Date | Time | Venue |
 |---|---|---|---|
+| **Rasm e Hina** | Wednesday, 16 December 2026 | 7:00 PM onwards | At Home, Wapda Colony, Multan, Pakistan — hosted by Mr. & Mrs. Irfan Ali |
 | **Baraat** | Thursday, 17 December 2026 | 7:00 PM onwards | Evention Marquee Multan, Haans Plaza, Bosan Road, Near Shalimar, Multan, Pakistan — hosted by Mr. & Mrs. Irfan Ali |
-| **Walima** | Sunday, 20 December 2026 | 7:00 PM onwards | BJ Lawn Marriage Hall, Education Avenue, Near Shell Petrol Pump, New Shalimar Colony, Multan, Pakistan — hosted by Mr. & Mrs. Yousuf Zia |
+| **Walima** | Sunday, 20 December 2026 | 7:00 PM onwards | BJ Lawn Marriage Hall, Education Avenue, Near Shell Petrol Pump, New Shalimar Colony, Multan, Pakistan — hosted by Mr. & Mrs. Engr. Yousuf Zia |
 
 - Bride: Ushna Irfan, daughter of Mr. & Mrs. Irfan Ali
-- Groom: Usama Zia, son of Mr. & Mrs. Yousuf Zia
+- Groom: Engr. Usama Zia, son of Mr. & Mrs. Engr. Yousuf Zia
 - Dates verified: 17 December 2026 is a Thursday; 20 December 2026 is a Sunday.
 - Countdown targets the Baraat: `2026-12-17T19:00:00+05:00` (7:00 PM PKT).
 
@@ -26,9 +27,11 @@ ushna-usama-wedding/
 ├── assets/
 │   ├── baraat-emerald.jpg   # Baraat card — emerald & gold (from the original invitation)
 │   ├── baraat-maroon.jpg    # Baraat card — maroon & gold (from the original invitation)
+│   ├── rasm-e-hina.jpg    # Rasm e Hina card — maroon & gold (from the original invitation)
 │   └── walima-ivory.jpg     # Walima card — ivory & gold (from the original invitation)
 ├── baraat.ics          # Add-to-calendar: Baraat, 17 Dec 2026, 14:00–18:00 UTC (= 7–11 PM PKT)
 ├── walima.ics          # Add-to-calendar: Walima, 20 Dec 2026, 14:00–18:00 UTC (= 7–11 PM PKT)
+├── rasmehina.ics       # Add-to-calendar: Rasm e Hina, 16 Dec 2026, 14:00–18:00 UTC (= 7–11 PM PKT)
 ├── vercel.json         # Static config: cleanUrls + security/cache headers
 ├── .gitignore
 └── README.md
@@ -40,10 +43,10 @@ ushna-usama-wedding/
 - **Hero** — Bismillah, "The Wedding of", Ushna & Usama in Great Vibes gold script, rotating gold mandala ring, live countdown, View Events / RSVP buttons
 - **Three.js golden particle field** (CDN) + floating gold petals, parallax hero
 - **Events** — two 3D-tilt cards (mousemove) with date, venue, address, hosts, Add to Calendar (.ics) and View on Google Maps links
-- **Timeline** — Baraat Thu 17 Dec → Walima Sun 20 Dec
+- **Timeline** — Rasm e Hina Wed 16 Dec → Baraat Thu 17 Dec → Walima Sun 20 Dec
 - **Invitations gallery** — all three original cards, click to open full-size lightbox
 - **Dress code / Good to know** — emerald/gold for Baraat, ivory/maroon/gold for Walima; arrive by 7 PM; photography welcome; December evenings in Multan are cool — bring a shawl/jacket
-- **RSVP form** — name, Baraat / Walima / Both / Regretfully can't attend, guest count, message. On submit it is sent automatically to the families at **isuya01@gmail.com** via FormSubmit (`https://formsubmit.co/ajax/isuya01@gmail.com`) — the guest never enters an email address. A copy is also saved in the guest's browser (`localStorage`, key `ushna-usama-rsvps`). If the send fails, the confirmation offers a mailto fallback to isuya01@gmail.com. **One-time activation required:** the first RSVP triggers a confirmation email from FormSubmit to isuya01@gmail.com — click the activation link in it once, and all RSVPs after that arrive automatically.
+- **RSVP form** — name, Rasm e Hina / Baraat / Walima / All celebrations / Regretfully can't attend, guest count, message. On submit it is sent automatically to the families at **isuya01@gmail.com** via FormSubmit (`https://formsubmit.co/ajax/isuya01@gmail.com`) — the guest never enters an email address. A copy is also saved in the guest's browser (`localStorage`, key `ushna-usama-rsvps`). If the send fails, the confirmation offers a mailto fallback to isuya01@gmail.com. **FormSubmit activated & verified (22 Nov 2026):** the one-time activation link was clicked and a live test RSVP confirmed delivery ("Your RSVP has been sent to the families"). Note: FormSubmit emails may land in the Spam folder of isuya01@gmail.com — mark "Not spam" / filter `from:formsubmit.co` to keep them in the inbox.
 - **Footer** — Ushna • Usama, Bismillah line, "Your presence will be our greatest blessing."
 
 ## Deploy to Vercel

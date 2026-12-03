@@ -170,6 +170,8 @@ main,.nav,.footer{position:relative;z-index:2}
 .event-card-inner{padding:0 0 30px;text-align:center;height:100%}
 .event-card.emerald{background:linear-gradient(170deg,#0a352e,#06231f 60%,#041a16);color:var(--ivory)}
 .event-card.emerald .event-title,.event-card.emerald .event-date,.event-card.emerald .event-venue{color:var(--gold-light)}
+.event-card.maroon{background:linear-gradient(170deg,#7a1a2e,#5e1220 60%,#400a16);color:var(--ivory)}
+.event-card.maroon .event-title,.event-card.maroon .event-date,.event-card.maroon .event-venue{color:var(--gold-light)}
 .event-card.ivory{background:linear-gradient(170deg,#fffaf0,#f7efdd 60%,#efe3c8);color:var(--ink);border:1px solid rgba(201,162,39,.55)}
 .event-card.ivory .event-title,.event-card.ivory .event-date,.event-card.ivory .event-venue{color:var(--maroon)}
 .event-thumb{overflow:hidden;aspect-ratio:3/4;max-height:420px}

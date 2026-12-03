@@ -52,8 +52,7 @@
       m = Math.floor(diff / 60000) % 60;
       s = Math.floor(diff / 1000) % 60;
     }
-    [['cd-d', d], ['cd-h', h], ['cd-m', m], ['cd-s', s],
-     ['cd2-d', d], ['cd2-h', h], ['cd2-m', m], ['cd2-s', s]].forEach(function (pair) {
+    [['cd-d', d], ['cd-h', h], ['cd-m', m], ['cd-s', s]].forEach(function (pair) {
       var el = document.getElementById(pair[0]);
       if (el) el.textContent = pad(pair[1]);
     });
@@ -158,10 +157,11 @@
       (message ? '  •  “' + message + '”' : '');
     var subject = encodeURIComponent('RSVP — Ushna & Usama Wedding — ' + name);
     var body = encodeURIComponent(
-      'RSVP for the wedding of Ushna Irfan & Usama Zia\n\n' +
+      'RSVP for the wedding of Ushna Irfan & Engr. Usama Zia\n\n' +
       'Name: ' + name + '\nAttending: ' + attending.value + '\nGuests: ' + guests +
       (message ? '\nMessage: ' + message : '') +
-      '\n\nBaraat — Thursday 17 December 2026, 7:00 PM, Evention Marquee Multan\n' +
+      '\n\nRasm e Hina — Wednesday 16 December 2026, 7:00 PM, At Home, Wapda Colony, Multan\n' +
+        'Baraat — Thursday 17 December 2026, 7:00 PM, Evention Marquee Multan\n' +
       'Walima — Sunday 20 December 2026, 7:00 PM, BJ Lawn Marriage Hall, Multan'
     );
     mailtoBtn.href = 'mailto:isuya01@gmail.com?subject=' + subject + '&body=' + body;
