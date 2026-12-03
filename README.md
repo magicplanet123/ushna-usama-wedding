@@ -8,7 +8,7 @@ No build step, no backend. Deploy as a static site on Vercel.
 
 | Event | Day & Date | Time | Venue |
 |---|---|---|---|
-| **Rasm e Hina** | Wednesday, 16 December 2026 | 7:00 PM onwards | At Home, Wapda Colony, Multan, Pakistan — hosted by Mr. & Mrs. Irfan Ali |
+| **Rasm e Hina** | Wednesday, 16 December 2026 | 7:00 PM onwards | At Home, Wapda Town, Multan, Pakistan — hosted by Mr. & Mrs. Irfan Ali & Mr. & Mrs. Engr. Yousuf Zia |
 | **Baraat** | Thursday, 17 December 2026 | 7:00 PM onwards | Evention Marquee Multan, Haans Plaza, Bosan Road, Near Shalimar, Multan, Pakistan — hosted by Mr. & Mrs. Irfan Ali |
 | **Walima** | Sunday, 20 December 2026 | 7:00 PM onwards | BJ Lawn Marriage Hall, Education Avenue, Near Shell Petrol Pump, New Shalimar Colony, Multan, Pakistan — hosted by Mr. & Mrs. Engr. Yousuf Zia |
 
@@ -25,10 +25,10 @@ ushna-usama-wedding/
 ├── styles.css          # Royal emerald / maroon / ivory / gold theme, responsive, mobile-first
 ├── script.js           # Countdown, Three.js gold dust, 3D tilt, parallax, reveal, lightbox, RSVP
 ├── assets/
-│   ├── baraat-emerald.jpg   # Baraat card — emerald & gold (from the original invitation)
-│   ├── baraat-maroon.jpg    # Baraat card — maroon & gold (from the original invitation)
-│   ├── rasm-e-hina.jpg    # Rasm e Hina card — maroon & gold (from the original invitation)
-│   └── walima-ivory.jpg     # Walima card — ivory & gold (from the original invitation)
+│   ├── baraat-emerald.jpg   # Baraat card — emerald & gold (earlier version, not used on the site)
+│   ├── baraat-maroon.jpg    # Baraat card — maroon & gold (final card, embedded in the site)
+│   ├── rasm-e-hina.jpg    # Rasm e Hina card — emerald & gold (final card, embedded in the site)
+│   └── walima-ivory.jpg     # Walima card — ivory & gold (final card, embedded in the site)
 ├── baraat.ics          # Add-to-calendar: Baraat, 17 Dec 2026, 14:00–18:00 UTC (= 7–11 PM PKT)
 ├── walima.ics          # Add-to-calendar: Walima, 20 Dec 2026, 14:00–18:00 UTC (= 7–11 PM PKT)
 ├── rasmehina.ics       # Add-to-calendar: Rasm e Hina, 16 Dec 2026, 14:00–18:00 UTC (= 7–11 PM PKT)

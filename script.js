@@ -160,7 +160,7 @@
       'RSVP for the wedding of Ushna Irfan & Engr. Usama Zia\n\n' +
       'Name: ' + name + '\nAttending: ' + attending.value + '\nGuests: ' + guests +
       (message ? '\nMessage: ' + message : '') +
-      '\n\nRasm e Hina — Wednesday 16 December 2026, 7:00 PM, At Home, Wapda Colony, Multan\n' +
+      '\n\nRasm e Hina — Wednesday 16 December 2026, 7:00 PM, At Home, Wapda Town, Multan\n' +
         'Baraat — Thursday 17 December 2026, 7:00 PM, Evention Marquee Multan\n' +
       'Walima — Sunday 20 December 2026, 7:00 PM, BJ Lawn Marriage Hall, Multan'
     );
